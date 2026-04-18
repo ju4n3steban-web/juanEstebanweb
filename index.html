@@ -1,30 +1,221 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>streaming y tv en vivo </title>
-    <link rel="shortcut icon" href="./img/icono1.ico" type="image/x-icon">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet"
-     integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT"
-     crossorigin="anonymous">
-     <!-- Estilo de letra -->
-      <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Madimi+One&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>streaming y tv en vivo </title>
+  <link rel="shortcut icon" href="./img/icono1.ico" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
+  <!-- Estilo de letra -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cardo:ital,wght@0,400;0,700;1,400&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Madimi+One&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
 </head>
+
 <body>
-    <div class="barra">
-        <img src="./img/iconowp.png" id="whatsapp-icon" alt="telefono">
+  <div class="barra">
+    <!-- Link del whatsapp -->
+    <a href="https://wa.me/573332275032">
+      <img src="./img/iconowp.png" id="whatsapp-icon" alt="telefono">
+    </a>
+  </div>
+  <section class="contenido">
+    <img src="./img/logo1.png" id="streaming-icon" alt="Streaming" srcset="">
+    <h1 class="texto-promocion">Bienvenido a nuestra página de streaming y TV en vivo</h1>
+    <!--Imagen del Carrito -->
+    <span id="carrito">Carrito 🛒</span>
+  </section>
+  <!--Barra de navegacion  -->
+  <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">IPTV</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Cursos</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                aria-expanded="false">
+                Plataformas</a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">HBO</a></li>
+                <li><a class="dropdown-item" href="#">Netflix</a></li>
+                <li><a class="dropdown-item" href="#">Amazon Prime</a></li>
+                <li><a class="dropdown-item" href="#">Paramount+</a></li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <!-- Fin de la barra de navegacion -->
+  <!--Inicio Carrousel -->
+  <div class="contenedor">
+    <div id="carouselExample" class="carousel slide active" data-bs-ride="carousel" data-bs-interval="3000">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="./img/mundial.jpeg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./img/Partidos.jpeg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="./img/Snacks.jpeg" class="d-block w-100" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
-    <section class="contenido">
-        <h1>Bienvenido a nuestra página de streaming y TV en vivo</h1>
-    </section>
+  </div>
+  <!--Fin Carrousel -->
 
+  <!-- Productos -->
+  <div class="contenedor-productos">
+    <div class="row">
+      <div class="card" style="width: 18rem;">
+        <img src="./img/Producto1.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center"></h5>
+          <p class="precio text-center"> 1 MES</p>
+          <p class="precio text-center"> $10 USD</p>
+          <p class="card-text">+ 9.000 canales de TV en vivo, deportes y eventos PPV, +40.OOO películas Y series. Disfruta de una experiencia de entretenimiento completa con nuestra suscripción IPTV.
+          </p>
+          <a href="#" class="btn btn-primary" data-id="1">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+            <div class="card" style="width: 18rem;">
+        <img src="./img/Producto1.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center"></h5>
+          <p class="precio text-center"> 4 MESES</p>
+          <p class="precio text-center"> $30 USD</p>
+          <p class="card-text">+ 9.000 canales de TV en vivo, deportes y eventos PPV, +40.OOO películas Y series. 
+            Disfruta de una experiencia de entretenimiento completa con nuestra suscripción IPTV.
+          </p>
+          </p>
+          <a href="#" class="btn btn-primary" data-id="2">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+            <div class="card" style="width: 18rem;">
+        <img src="./img/Producto1.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center"></h5>
+          <p class="precio text-center"> 8 MESES</p>
+          <p class="precio text-center"> $50 USD</p>
+          <p class="card-text">+ 9.000 canales de TV en vivo, deportes y eventos PPV, +40.OOO películas Y series.
+             Disfruta de una experiencia de entretenimiento completa con nuestra suscripción IPTV.
+          </p>
+          <a href="#" class="btn btn-primary" data-id="3">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+                <div class="card" style="width: 18rem;">
+        <img src="./img/Producto1.jpeg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title text-center"></h5>
+          <p class="precio text-center"> 12 MESES</p>
+          <p class="precio text-center"> $65 USD</p>
+          <p class="card-text">+ 9.000 canales de TV en vivo, deportes y eventos PPV, +40.OOO películas Y series.
+             Disfruta de una experiencia de entretenimiento completa con nuestra suscripción IPTV.
+          </p>
+          <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+                <div class="card" style="width: 18rem;">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.
+          </p>
+          <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+                <div class="card" style="width: 18rem;">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.
+          </p>
+          <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+                <div class="card" style="width: 18rem;">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.
+          </p>
+          <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+                <div class="card" style="width: 18rem;">
+        <img src="..." class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Card title</h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.
+          </p>
+          <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+      </div>
+      <!-- Termina la card -->
+    </div>
+  </div>
+  <!-- TABLA PARA EL CARRITO -->
+  <div id="carrito" class="table-responsive">
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Precio</th>
+          <th>Cantidad</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Aquí se agregarán los productos del carrito dinámicamente -->
+      </tbody>
+    </table>
+    <div class="total">$0</div>
+  </div>
 
- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js"
-integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8"
-crossorigin="anonymous"></script>    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-u1OknCvxWvY5kfmNBILK2hRnQC3Pr17a+RTT6rIHI7NnikvbZlHgTPOOmMi466C8"
+      crossorigin="anonymous"></script>
+      <script src="./js/index.js"></script>
 </body>
+
 </html>
